@@ -1,1 +1,3 @@
-Welcome to the scraping-for-journalists wiki!
+Slowly organizing resources.
+
+Here's one: http://schoolofdata.org/2013/11/25/scraping-the-web/
