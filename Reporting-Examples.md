@@ -1,4 +1,3 @@
-# Reporting Examples
 I asked NICAR-L for stories that couldn't have been written without scraping and got a nice list. I'd love your contributions. And I'd (really) love it if someone had time to add dates to these!
 
 + [Doctors & Sex Abuse](http://doctors.ajc.com/about_this_investigation/), Atlanta Journal-Constitution; via @dannguyen: 
